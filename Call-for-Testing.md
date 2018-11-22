@@ -1,19 +1,19 @@
-I would like to announce a call of testing for the yad-brlin snap.  Yet Another Dialog is a program that allows you to display GTK+ dialog boxes from the command line or shell scripts.
+I would like to announce a call of testing for the yad snap.  Yet Another Dialog is a program that allows you to display GTK+ dialog boxes from the command line or shell scripts.
 
 ## How to Install
 ([Don't have snapd installed?](https://snapcraft.io/docs/core/install))
 
 ### In Terminal
     # Install Snap #
-    sudo snap install --channel=beta yad-brlin
-    #sudo snap install yad-brlin
+    sudo snap install --channel=beta yad
+    #sudo snap install yad
     
     # Launch the Application #
-    snap run yad-brlin.yad
-    snap run yad-brlin.yad-icon-browser
+    snap run yad.yad
+    snap run yad.yad-icon-browser
 
 ### The Graphical Way
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/yad-brlin)
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/yad)
 
 ## What is Working
 * `--button`
