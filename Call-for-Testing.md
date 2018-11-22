@@ -11,7 +11,7 @@ I would like to announce a call of testing for the yad snap.  Yet Another Dialog
     #sudo snap install yad
     
     # Launch the Application #
-    snap run yad.yad
+    snap run yad
     snap run yad.yad-icon-browser
 
 ### The Graphical Way
