@@ -1,5 +1,7 @@
 I would like to announce a call of testing for the yad snap.  Yet Another Dialog is a program that allows you to display GTK+ dialog boxes from the command line or shell scripts.
 
+![Screenshot](https://cdn.staticaly.com/gh/Lin-Buo-Ren/yad-snap/0291100a/snap/local/screenshots/demo-text.png)
+
 ## How to Install
 ([Don't have snapd installed?](https://snapcraft.io/docs/core/install))
 
